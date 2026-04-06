@@ -12,16 +12,31 @@ class UI {
     }
 
     init() {
-        this.homeButton = document.querySelector('#home-button'),
-        this.menuButton = document.querySelector('#menu-button'),
-        this.aboutButton = document.querySelector('#about-button');
+        this.tabButtons = document.querySelectorAll('.tab-button');
+        this.content = document.querySelector('.content');
     }
 
     bindEvents() {
-        this.homeButton.addEventListener('click', createHomeTab);
-        this.menuButton.addEventListener('click', createMenuTab);
-        this.aboutButton.addEventListener('click', createAboutTab);
+        const tabArray = Array.from(this.tabButtons)
+        tabArray.forEach(tabButton => tabButton.addEventListener('click', this.createTab));
+    }
+
+    createTab = (event) => {
+        const tab = event.target.textContent;
+        this.content.innerHTML = '';
+        switch (tab) {
+            case 'Home':
+                createHomeTab(this.content);
+                break;
+            case 'Menu':
+                createMenuTab(this.content);
+                break;
+            case 'About':
+                createAboutTab(this.content);
+                break;
+        }
     }
 }
 
 const ui = new UI();
+createHomeTab(ui.content);
