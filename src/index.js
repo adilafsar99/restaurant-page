@@ -1,3 +1,6 @@
+import './template.css';
+import '@fortawesome/fontawesome-free/css/all.css';
+
 import createHomeTab from "./home-tab.js";
 import createMenuTab from "./menu-tab.js";
 import createAboutTab from "./about-tab.js";

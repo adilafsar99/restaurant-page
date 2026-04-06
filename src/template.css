@@ -1,0 +1,57 @@
+:root {
+    --header-bg-color: #10ac4c;
+    --btn-bg-color: #d8381c;
+    --body-bg-color: #08cf54;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #ffffff;
+}
+
+body {
+    background-color: var(--body-bg-color);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+button {
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+.header, .footer {
+    background-color: var(--header-bg-color);
+    padding: 1em;
+}
+
+.tabs {
+    width: 30vw;
+    margin: 0 auto;
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+
+.tab-button {
+    background-color: var(--btn-bg-color);
+    padding: 0.5em;
+    border-radius: 0.5em;
+}
+
+#content {
+    background-color: var(--header-bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+}
+
+.footer {
+    text-align: center;
+}
