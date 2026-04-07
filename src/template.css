@@ -44,11 +44,10 @@ button {
     border-radius: 0.5em;
 }
 
-#content {
+.content {
+    height: 100%;
     background-color: var(--header-bg-color);
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    margin: 2em;
     padding: 1em;
 }
 
