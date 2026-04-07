@@ -30,9 +30,11 @@ export default function createHomeTab(container) {
     const attribution = document.createElement('span');
     attribution.classList.add('attribution');
     const attributedPersonLink = document.createElement('a');
-    attributedPersonLink.textContent = 'David Spencer';
+    attributedPersonLink.textContent = 'Rumman Amin';
+    attributedPersonLink.href = 'https://unsplash.com/@rumanamin?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText';
     const attributedSiteLink = document.createElement('a');
     attributedSiteLink.textContent = 'Unsplash';
+    attributedSiteLink.href = 'https://unsplash.com/photos/assorted-type-foods-nKs-oXRGGEg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText';
     attribution.append('Photo by ', attributedPersonLink, ' on ', attributedSiteLink);
 
     imageDiv.appendChild(image);

@@ -7,7 +7,7 @@ export default function createMenuTab(container) {
     const heading = document.createElement('h1');
     heading.textContent = 'Our Menu';
 
-    menuPage.appendChild(heading)
+    menuPage.appendChild(heading);
 
-    container.appendChild(menuPage)
+    container.appendChild(menuPage);
 }
