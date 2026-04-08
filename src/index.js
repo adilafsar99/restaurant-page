@@ -3,7 +3,7 @@ import '@fortawesome/fontawesome-free/css/all.css';
 
 import createHomeTab from "./home-tab.js";
 import createMenuTab from "./menu-tab.js";
-import createAboutTab from "./about-tab.js";
+import createOrderTab from "./order-tab.js";
 
 class UI {
     constructor() {
@@ -31,8 +31,8 @@ class UI {
             case 'Menu':
                 createMenuTab(this.content);
                 break;
-            case 'About':
-                createAboutTab(this.content);
+            case 'Order':
+                createOrderTab(this.content);
                 break;
         }
     }
