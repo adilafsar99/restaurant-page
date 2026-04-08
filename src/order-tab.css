@@ -1,3 +1,50 @@
-.hidden {
-    display: none;
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--btn-bg-color);
+    width: min(60%, 400px);
+    height: 70vh;
+    margin: 0 auto;
+    padding: 1em;
+    border: 3px solid var(--form-border-color);
+    border-radius: 10px;
+}
+
+#field-set {
+    font-size: 2em;
+}
+
+.label {
+    font-size: 1.2em;
+}
+
+.input {
+    width: 100%;
+    margin-top: 0.2em;
+    padding: 0.5em;
+    color: var(--btn-bg-color);
+    border-radius: 5px;
+    border: 2px solid var(--form-border-color);
+}
+
+option {
+    background-color: var(--form-border-color);
+}
+
+#place-order-btn {
+    background-color: var(--body-bg-color);
+    width: 50%;
+    font-weight: bold;
+    padding: 0.5em;
+    border-radius: 5px;
+    border: 2px solid var(--form-border-color);
+    align-self: center;
+    transition: all 0.2sec ease;
+}
+
+#place-order-btn:hover {
+    color: #fff;
+    background-color: var(--header-bg-color);
+    border-color: var(--body-bg-color);
 }

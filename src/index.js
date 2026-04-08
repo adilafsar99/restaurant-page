@@ -22,9 +22,12 @@ class UI {
     }
 
     createTab = (event) => {
-        const tab = event.target.textContent;
+        const tab = event.target;
+        const tabText = tab.textContent;
+        this.tabButtons.forEach(tabButton => tabButton.classList.remove('selected-tab'));
+        tab.classList.add('selected-tab');
         this.content.innerHTML = '';
-        switch (tab) {
+        switch (tabText) {
             case 'Home':
                 createHomeTab(this.content);
                 break;
@@ -39,4 +42,5 @@ class UI {
 }
 
 const ui = new UI();
+ui.tabButtons[0].classList.add('selected-tab');
 createHomeTab(ui.content);

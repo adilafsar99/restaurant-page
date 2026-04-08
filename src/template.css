@@ -2,6 +2,7 @@
     --header-bg-color: #10ac4c;
     --btn-bg-color: #d8381c;
     --body-bg-color: #08cf54;
+    --form-border-color: #f06829;
 }
 
 * {
@@ -50,7 +51,12 @@ button {
 .tab-button {
     background-color: var(--btn-bg-color);
     padding: 0.5em;
+    border-color: var(--form-border-color);
     border-radius: 0.5em;
+}
+
+.selected-tab {
+    background-color: var(--form-border-color);
 }
 
 .content {

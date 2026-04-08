@@ -2,14 +2,11 @@ import './order-tab.css';
 
 const handleSubmit = (event) => {
    event.preventDefault();
-   const form = document.querySelector('.form');
-   const submitMessage = document.querySelector('.submit-message');
-   form.classList.add('hidden');
-   submitMessage.classList.remove('hidden');
+   const orderButton = document.querySelector('#place-order-btn');
+   orderButton.textContent = 'Order Placed!';
    setTimeout(() => {
-       form.classList.remove('hidden');
-       submitMessage.classList.add('hidden');
-   }, 3000);
+       orderButton.textContent = 'Place Order';
+   }, 2000);
 }
 
 export default function createOrderTab(container) {
@@ -21,6 +18,7 @@ export default function createOrderTab(container) {
     const form = document.createElement('form');
     form.classList.add('form');
     const fieldSet = document.createElement('field-set');
+    fieldSet.id = 'field-set';
     const legend = document.createElement('legend');
     legend.textContent = 'Your Order';
     fieldSet.appendChild(legend);
@@ -98,7 +96,7 @@ export default function createOrderTab(container) {
     option.value = 'online';
     select.appendChild(option);
     label.appendChild(select);
-    servingRow.appendChild(label);
+    paymentRow.appendChild(label);
 
     const addressRow = document.createElement('div');
     addressRow.classList.add('form-row');
@@ -115,21 +113,14 @@ export default function createOrderTab(container) {
     addressRow.appendChild(label);
 
     const orderButton = document.createElement('button');
-    orderButton.id = 'order-button';
+    orderButton.id = 'place-order-btn';
     orderButton.type = 'submit';
     orderButton.textContent = 'Place Order';
     orderButton.onclick = handleSubmit;
 
     form.append(fieldSet, nameRow, dishRow, servingRow, paymentRow, addressRow, orderButton);
 
-    const submitMessage = document.createElement('div');
-    submitMessage.classList.add('submit-message', 'hidden');
-    const messageText = document.createElement('p');
-    messageText.id = 'message-text';
-    messageText.textContent = `Your order was placed successfully. We'll contact you soon`;
-    submitMessage.appendChild(messageText);
-
-    orderPage.append(form, submitMessage);
+    orderPage.appendChild(form);
 
     container.appendChild(orderPage);
 }
