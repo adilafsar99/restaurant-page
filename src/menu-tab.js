@@ -1,5 +1,10 @@
 import './menu-tab.css';
 import smokeyPizza from './images/smokey-bbq-beef-pizza.jpg';
+import yellowCrepes from './images/yellow-cloud-crepes.jpg';
+import chickenKaraage from './images/chicken-karaage-rice-bowl.jpg';
+import tuttiFruttiShake from './images/tutti-frutti-shake.jpg';
+import menchiKatsu from './images/menchi-katsu-japanese-curry.jpg';
+import tuscanChicken from './images/tuscan-chicken.jpg';
 
 const menuItems = [
     {
@@ -7,20 +12,20 @@ const menuItems = [
         title: 'Smokey BBQ Beef Pizza',
     },
     {
-        image: smokeyPizza,
-        title: 'Smokey BBQ Beef Pizza',
+        image: yellowCrepes,
+        title: 'Yellow Cloud Crepes',
     }, {
-        image: smokeyPizza,
-        title: 'Smokey BBQ Beef Pizza',
+        image: chickenKaraage,
+        title: 'Chicken Karaage Rice Bowl',
     }, {
-        image: smokeyPizza,
-        title: 'Smokey BBQ Beef Pizza',
+        image: tuttiFruttiShake,
+        title: 'Tutti Frutti Shake',
     }, {
-        image: smokeyPizza,
-        title: 'Smokey BBQ Beef Pizza',
+        image: menchiKatsu,
+        title: 'Menchi Katsu Japanese Curry',
     }, {
-        image: smokeyPizza,
-        title: 'Smokey BBQ Beef Pizza',
+        image: tuscanChicken,
+        title: 'Tuscan Chicken',
     },
 ]
 
